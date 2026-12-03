@@ -2,9 +2,9 @@
 
 **いつものkintone設定画面で、どこを変えたか確認できます。** フォームでは変更したフィールドに印が付き、チップにカーソルを合わせると、計算式やルックアップの参照先をその場で確認できます。
 
-| 無料版 | 利用状況（2026年11月30日） | 主な機能 |
+| 無料版 | 公開状況・入手先 | 主な機能 |
 | --- | --- | --- |
-| Chrome拡張版 1.0.0 | Chrome ウェブストアに審査申請済み。Tampermonkeyは不要です。 | 設定概要、運用中と下書きの差分、運用設定の履歴保存・比較 |
+| Chrome拡張版 1.0.0 | [Chrome ウェブストア](https://chromewebstore.google.com/detail/kintone-config-lens/cecfmjjdjednmbngldjfjnmmaeimdbji?hl=ja)で公開中。Tampermonkeyは不要です。 | 設定概要、運用中と下書きの差分、運用設定の履歴保存・比較 |
 | Tampermonkey版 0.9.2 | 公開ベータ版。[ダウンロード・導入手順](#tampermonkey版のインストール) | 設定概要、運用中と下書きの差分 |
 
 ![フォーム上に表示される設定チップとConfig Lensの操作バー（架空データによるデモ）](docs/images/overview.jpg)
